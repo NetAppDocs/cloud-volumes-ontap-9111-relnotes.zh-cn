@@ -16,7 +16,18 @@ summary: Cloud Volumes ONTAP 9.11.1提供了一项新的增强功能。
 [role="lead"]
 Cloud Volumes ONTAP 9.11.1提供了新的增强功能。
 
-最新版本的BlueXP还引入了其他功能和增强功能。请参见 https://docs.netapp.com/us-en/cloud-manager-cloud-volumes-ontap/whats-new.html["《BlueXP发行说明》"^] 了解详细信息。
+最新版本的 NetApp Console 中还引入了其他功能和增强功能。有关详细信息，请参见 https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/whats-new.html["Cloud Volumes ONTAP"^]。
+
+
+
+[[9-11-1p20hf1-7-december-2026]]
+== 9.11.1P20HF1（2026年12月7日）
+
+9.11.1 P20HF1 补丁现已可用于所有云提供商的 Cloud Volumes ONTAP。此补丁与 9.11.1 的 ONTAP 修补程序兼容。
+
+对于 Cloud Volumes ONTAP 系统，可能会提示您在控制台中升级到此修补程序。但是，仅当控制台代理版本为 4.12.0 或更高版本时，才支持此修补程序。如果控制台代理版本低于 4.12.0，请忽略此提示。
+
+link:https://docs.netapp.com/us-en/console-setup-admin/whats-new.html#console-agent-4-12-0["Console 代理 4.12.0"^]
 
 
 
